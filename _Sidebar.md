@@ -1,5 +1,5 @@
 🐘🦆
 <ul>
-<li>[User Documentation](user.md)</li>
+<li>[User Documentation](wiki/User)</li>
 
 </ul>
