@@ -6,7 +6,7 @@
   * [Lists](Your-Lists)
 
 
-* [Administration Documentation(Administration)
+* [Administration Documentation](Administration)
   * [Configuration](Configuration)
     * [App Settings](App-Settings)
     * [Defaults](Defaults-For-Userconfig)
