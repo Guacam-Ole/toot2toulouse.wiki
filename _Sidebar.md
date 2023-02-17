@@ -3,7 +3,6 @@
 * [User Documentation](User)
   * [Register](Register)
   * [Settings](Your-Settings)
-  * [Lists](Your-Lists)
 
 
 * [Administration](Administration)
