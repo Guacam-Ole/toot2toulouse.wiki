@@ -12,3 +12,4 @@ The Service application does all the heavy work like collecting toots and sendin
 |unblock|[userid]|remove block from a single user|
 |🔮stats||collect and store statistics|
 |🔮ping||ping other instances about your existence|
+|🔮cleanup|remove inactive users (blocked by auth error) (Intervals.AuthFailureDeleteDays)
