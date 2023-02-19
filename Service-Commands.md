@@ -10,6 +10,6 @@ The Service application does all the heavy work like collecting toots and sendin
 |single|[userid] [tootid]|sends a single toot. Is meant for admin-tests and NOT for regular users as updates will not be saved|
 |block|[userid]|block a single user|
 |unblock|[userid]|remove block from a single user|
-|🔮stats||collect and store statistics|
-|🔮ping||ping other instances about your existence|
-|🔮cleanup||remove inactive users (blocked by auth error) (Intervals.AuthFailureDeleteDays)|
+|stats||collect and store statistics|
+|ping||ping other instances about your existence| 
+|cleanup||remove inactive users (blocked by auth error) (Intervals.AuthFailureDeleteDays)|
